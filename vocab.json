@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "exportDate": "2026-12-15T02:55:01.461Z",
+  "exportDate": "2026-12-15T03:20:37.287Z",
   "myDiaries": [
     {
       "date": "2026-10-07",
@@ -3902,6 +3902,42 @@
             "contain | v. 包含、容納",
             "retain | v. 保留、留住",
             "Please attach a portfolio of past projects that are pertinent to the senior product planner role when submitting your online application. | 線上提交申請時，請附上一份與資深產品企劃職位相關的過往專案作品集"
+          ]
+        }
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "word": "cuisine",
+      "wordNote": "字根 cuis- = 煮（同 cook、kitchen）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "concept": "料理",
+          "sentences": [
+            "French cuisine | 法式烹飪",
+            "The new downtown restaurant specializes in authentic Italian cuisine. | 市中心的新餐廳專攻道地義式料理"
+          ]
+        }
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "word": "confectionery",
+      "wordNote": "con-（一起、徹底），fect / fac / fic（製作、調配），-ion（行為、成品），-ery-ery某類物品的總稱；商店／場所，如同 bakery 烘焙坊、stationery 文具）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "concept": "〔總稱，不可數〕糖果、巧克力、西點甜點",
+          "sentences": [
+            "To boost impulse purchases, the supermarket chain relocated its confectionery section closer to the main checkout counters. | 為了刺激衝動型消費，這家連鎖超市將其糖果甜點區移至更靠近主要結帳櫃檯的位置"
+          ]
+        },
+        {
+          "pos": "n.",
+          "concept": "〔可數〕糖果店、糕餅店",
+          "sentences": [
+            "Founded in 1924, the family-owned confectionery is renowned for its handcrafted truffles and seasonal gift boxes. | 創立於 1924 年，這家家族經營的糖果糕餅店以其手工松露巧克力與季節性禮盒聞名"
           ]
         }
       ],
