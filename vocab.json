@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "exportDate": "2026-12-15T03:20:37.287Z",
+  "exportDate": "2026-12-16T02:41:38.380Z",
   "myDiaries": [
     {
       "date": "2026-10-07",
@@ -3942,6 +3942,53 @@
         }
       ],
       "date": "2026-12-15"
+    },
+    {
+      "word": "network",
+      "wordNote": "net（網、網格）,work（編織物、結構、工作）",
+      "meanings": [
+        {
+          "pos": "n.",
+          "concept": "建立人脈、商務社交聯誼",
+          "sentences": [
+            "networking event / reception | 商務聯誼交流會"
+          ]
+        }
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "word": "acquire",
+      "wordNote": "ad-（朝向、往……）, quir（尋求、詢問、探索）企業或個人「朝著（ac-）特定目標去尋求探索（quire）」，經過評估、談判或學習後，正式把它變成自己的資產或能力",
+      "meanings": [
+        {
+          "pos": "v.",
+          "concept": "獲得、取得、購得；收購",
+          "sentences": [
+            "acquire a company / brand / stake | 收購、併購或取得股份",
+            "To strengthen its presence in the European market, the logistics group announced plans to acquire a regional freight forwarder next quarter. | 為了強化在歐洲市場的布局，該物流集團宣布計畫於下一季收購一家區域性貨運承攬商",
+            "The manufacturing plant recently acquired automated inventory-tracking software to reduce manual entry errors and speed up order fulfillment. | 這座製造廠最近購得一套自動化庫存追蹤軟體，以減少人工輸入錯誤並加快訂單履行速度"
+          ]
+        },
+        {
+          "pos": "v.",
+          "concept": "習得〔技能／知識〕",
+          "sentences": [
+            "Through the six-week mentorship program, junior analysts can acquire practical skills in financial modeling and data visualization. | 透過這項為期六週的導師計畫，初階分析師能夠習得財務建模與資料視覺化的實務技能"
+          ]
+        },
+        {
+          "pos": "n.",
+          "concept": "延伸字",
+          "sentences": [
+            "acquisition | n. 收購、併購；獲得物、新添購的資產",
+            "require | v. 需要、要求、規定",
+            "inquire | v. 詢問、查詢、調查",
+            "request | v. / n. 請求、要求"
+          ]
+        }
+      ],
+      "date": "2026-12-16"
     }
   ]
 }
