@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "exportDate": "2026-12-16T02:41:38.380Z",
+  "exportDate": "2026-12-17T02:35:07.709Z",
   "myDiaries": [
     {
       "date": "2026-10-07",
@@ -3989,6 +3989,159 @@
         }
       ],
       "date": "2026-12-16"
+    },
+    {
+      "word": "Compassionate",
+      "wordNote": "com-（一起、共同），pass / path / pat（感受、承受痛苦、情感）-ion（狀態、情感）-ate（具有……特質的）",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "concept": "富有同情心的",
+          "sentences": [
+            "Under the updated employee handbook, full-time staff members are entitled to up to five days of paid compassionate leave in the event of a family emergency or loss. | 根據更新後的員工手冊，全職員工在遭遇家庭緊急狀況或親人離世時，享有最多五天的有薪緊急家庭事假／喪假"
+          ]
+        },
+        {
+          "pos": "n.",
+          "concept": "延伸字",
+          "sentences": [
+            "sympathy | n. 同情、慰問（sym- 一起 ＋ pathy 感受）"
+          ]
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "word": "Suspicious",
+      "wordNote": "sub-（在底下、暗中、偷偷地），spic / spec（看、觀察、注視），-ious（形容詞字尾）",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "concept": "抱持懷疑態度的",
+          "sentences": []
+        },
+        {
+          "pos": "n.",
+          "concept": "延伸字",
+          "sentences": [
+            "suspect | （v. 懷疑、猜測）/（n. 嫌疑犯）",
+            "inspect | （v. 檢查、視察）in- 向內 ＋ spect 看",
+            "aspect | （n. 方面、層面）a- 朝向 ＋ spect 看"
+          ]
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "word": "proteste",
+      "wordNote": "pro-（向前、公開地、在眾人面前），test（證人、見證、聲明）公開站出來（pro-）作證（test）表達自己的立場與異議",
+      "meanings": [
+        {
+          "pos": "v.",
+          "concept": "抗議、反對、提出異議",
+          "sentences": [
+            "Local residents protested against the proposed construction of a new distribution center near the residential park, citing concerns over heavy truck traffic. | 當地居民抗議這項在住宅公園旁興建新配送中心的提案，理由是擔心重型卡車帶來的交通問題"
+          ]
+        },
+        {
+          "pos": "n.",
+          "concept": "延伸字",
+          "sentences": [
+            "protester | （n. 抗議者、反對者）",
+            "testify | （v. 作證、證明，法務與新聞常見）",
+            "attest | （v. 證明、證實，常搭配 to，如 attest to the quality 證明品質優良）"
+          ]
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "word": "contrary",
+      "wordNote": "contra-（反對、相對、相反），-ary（形容詞／名詞字尾）",
+      "meanings": [
+        {
+          "pos": "adj.",
+          "concept": "相反的，對立的;完全不同的",
+          "sentences": [
+            "a contrary point of view | 相反的觀點"
+          ]
+        },
+        {
+          "pos": "n.",
+          "concept": "相反；反面；對立面；相反事物",
+          "sentences": [
+            "on the contrary | 恰恰相反；剛好相反",
+            "The new automated software has not slowed down our order processing; on the contrary, it has reduced fulfillment time by nearly thirty percent. | 這套新的自動化軟體並沒有拖慢我們的訂單處理速度；恰恰相反，它將出貨履行時間縮短了將近百分之三十"
+          ]
+        },
+        {
+          "pos": "n.",
+          "concept": "延伸字",
+          "sentences": [
+            "contradict | v. 反駁、與……矛盾（名詞 contradiction 矛盾、形容詞 contradictory 自相矛盾的）",
+            "contrast | n. / v. 對比、對照（高頻片語 in contrast to 與……形成對比）",
+            "counterpart | n. 職位對等的人、相對應的事物（counter- 相對 ＋ part 角色）",
+            "counteract | v. 抵銷、消除……的影響（counter- 反向 ＋ act 行動）"
+          ]
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "word": "dispose",
+      "wordNote": "dis-（分開、分散、移開）,pos / pon（放置、擺放）",
+      "meanings": [
+        {
+          "pos": "v.",
+          "concept": "處置、處理、丟棄",
+          "sentences": [
+            "All electronic waste, including outdated laptops and lithium batteries, must be disposed of through the company's certified recycling vendor | 所有電子廢棄物，包含過時的筆記型電腦與鋰電池，都必須透過公司認證的回收廠商進行處置／報廢處理",
+            "Please note that our conference rooms and technical support staff will be at your disposal throughout the three-day trade show. | 請留意，在為期三天的商展期間，我們的會議室與技術支援人員將隨時供您調度／為您服務"
+          ]
+        },
+        {
+          "pos": "n.",
+          "concept": "延伸字",
+          "sentences": [
+            "disposable | adj. 拋棄式的、用完即丟的；可自由支配的：如 disposable income（可支配所得）、disposable cups（拋棄式紙杯）",
+            "propose | pro- 向前 ＋ pose 放）：把想法放到大家面前 → v. 提議、提案",
+            "compose | （com- 一起 ＋ pose 放）：放一起組成 → v. 組成、撰寫"
+          ]
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "word": "attribute",
+      "wordNote": "ad-（朝向、給……）,tribut（分配、給予、繳納）銷售報告上出現了一筆亮眼的業績成長，主管把這份功勞「指定、歸給",
+      "meanings": [
+        {
+          "pos": "n.",
+          "concept": "屬性、特質、特徵",
+          "sentences": [
+            "Strong analytical thinking and attention to detail are essential attributes for a senior supply chain planner. | 強大的分析思維與對細節的注重，是資深供應鏈規劃師不可或缺的特質"
+          ]
+        },
+        {
+          "pos": "v.",
+          "concept": "把……歸功於",
+          "sentences": [
+            "attribute A to B | 把 A 歸因於／歸功於 B",
+            "Management attributed the ten percent surge in quarterly online sales to the redesigned mobile checkout interface. | 管理層將本季線上銷售額激增百分之十，歸功於重新設計的行動端結帳介面",
+            "The recent shipping delays can be attributed to severe winter storms across northern port facilities. | 近期的出貨延誤，可歸因於北部港口設施遭遇的嚴重冬季風暴"
+          ]
+        },
+        {
+          "pos": "n.",
+          "concept": "延伸字",
+          "sentences": [
+            "contribute | （con- 一起 ＋ tribute 給予）：大家一起出錢出力→v. 貢獻、捐贈、促成",
+            "distribute | （dis- 分開 ＋ tribute 分配）：分開派送出去→v. 分發、配送、經銷",
+            "tribute | （n. 讚頌、致敬、貢品））：如 pay tribute to（向……致敬）"
+          ]
+        }
+      ],
+      "date": "2026-12-17"
     }
   ]
 }
